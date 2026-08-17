@@ -352,7 +352,10 @@ textarea:focus {
   animation: cardIn 0.5s cubic-bezier(0.22,1,0.36,1) both;
 }
 [data-fs-success].visible,
-[data-fs-success][style*="display"] { display: flex; }
+[data-fs-success][style*="display: block"],
+[data-fs-success][style*="display:block"] { 
+  display: flex !important; 
+}
 
 .tick {
   width: 48px; height: 48px;
@@ -361,7 +364,7 @@ textarea:focus {
   background: var(--trust-bg);
   display: grid;
   place-items: center;
-  margin-bottom: 2px;
+  margin: 0 auto 2px;
 }
 
 .fs-success-title {
