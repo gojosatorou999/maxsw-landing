@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligence Designed To Evolve</title>
+  <meta name="description" content="Max SW Solutions — AI & SaaS. Tell us what you're building." />
+
+  <!-- Inter (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- BubbledotICG-FinePos (display / retro dot-matrix) -->
+  <link href="https://db.onlinewebfonts.com/c/8cb707a9b8a73f8a7403336b861c3074?family=BubbledotICG-FinePos" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ░░ BACKGROUND VIDEO ░░ -->
+  <div class="bg" aria-hidden="true">
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source
+        src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260809_012548_ef22562c-c0ae-4816-ad9d-f8922af4e6a7.mp4"
+        type="video/mp4"
+      />
+    </video>
+    <div class="bg-scrim"></div>
+  </div>
+
+  <!-- ░░ ROTATING RECTANGLE RINGS ░░ -->
+  <div class="rings" aria-hidden="true">
+    <div class="ring ring-1"></div>
+    <div class="ring ring-2"></div>
+    <div class="ring ring-3"></div>
+    <div class="ring ring-4"></div>
+    <div class="ring ring-5"></div>
+  </div>
+
+  <!-- ░░ CORNER WATERMARKS ░░ -->
+  <span class="watermark wm-tl">Max SW Solutions</span>
+  <span class="watermark wm-br">AI &amp; SaaS Studio</span>
+
+  <!-- ░░ CENTERED FORM ░░ -->
+  <main class="stage">
+    <div class="card">
+
+      <div class="card-head">
+        <h1 class="card-title">Get Started</h1>
+        <p class="card-sub">Tell us what you're building — we'll reach out within 24&nbsp;hrs.</p>
+      </div>
+
+      <!-- Formspree global feedback -->
+      <div data-fs-success class="fs-success">
+        <div class="tick">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M4.5 11.5l4.5 4.5 8-9" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p class="fs-success-title">You're on the list.</p>
+        <p class="fs-success-msg">We got your message. Expect a reply soon.</p>
+      </div>
+      <div data-fs-error class="fs-error-global"></div>
+
+      <form class="form" id="signup-form" novalidate>
+
+        <div class="row">
+          <div class="field">
+            <input type="text" name="name" placeholder="Full Name"
+              autocomplete="name" required data-fs-field />
+            <span class="fs-field-err" data-fs-error="name"></span>
+          </div>
+          <div class="field">
+            <input type="email" name="email" placeholder="Email Address"
+              autocomplete="email" required data-fs-field />
+            <span class="fs-field-err" data-fs-error="email"></span>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <input type="text" name="company" placeholder="Company / Project" data-fs-field />
+          </div>
+          <div class="field">
+            <select name="type" required data-fs-field id="type-select">
+              <option value="" disabled selected>What are you building?</option>
+              <option value="ai-agent">AI Agent / Automation</option>
+              <option value="saas">SaaS Product</option>
+              <option value="llm-app">LLM Application</option>
+              <option value="data-pipeline">Data Pipeline</option>
+              <option value="consulting">Consulting / Strategy</option>
+              <option value="other">Something else</option>
+            </select>
+            <span class="fs-field-err" data-fs-error="type"></span>
+          </div>
+        </div>
+
+        <div class="field full">
+          <textarea name="message" rows="3"
+            placeholder="Describe your idea, timeline, and goals…"
+            data-fs-field></textarea>
+          <span class="fs-field-err" data-fs-error="message"></span>
+        </div>
+
+        <button type="submit" class="cta" data-fs-submit-btn>
+          Send Message
+          <svg class="cta-arrow" width="15" height="15" viewBox="0 0 15 15" fill="none">
+            <path d="M2.5 7.5h10M9 4l3.5 3.5L9 11" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <p class="fine">No spam. We respond personally.</p>
+
+      </form>
+
+    </div>
+  </main>
+
+  <!-- Formspree AJAX -->
+  <script>
+    window.formspree = window.formspree || function () {
+      (formspree.q = formspree.q || []).push(arguments);
+    };
+    formspree('initForm', { formElement: '#signup-form', formId: 'mvkpwnla' });
+  </script>
+  <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  <script src="main.js"></script>
+</body>
+</html>
