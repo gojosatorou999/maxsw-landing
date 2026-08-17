@@ -202,12 +202,12 @@ body {
 /* ── Card header ── */
 .card-head { margin-bottom: 24px; }
 
-/* BubbledotICG-FinePos for the title — retro dot-matrix vibe */
+/* Title */
 .card-title {
-  font-family: var(--font-disp);
+  font-family: var(--font-sans);
   font-size: 32px;
-  font-weight: 400;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  letter-spacing: -0.03em;
   color: var(--text);
   margin-bottom: 8px;
   line-height: 1.1;
@@ -368,9 +368,9 @@ textarea:focus {
 }
 
 .fs-success-title {
-  font-family: var(--font-disp);
+  font-family: var(--font-sans);
   font-size: 24px;
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--text);
 }
